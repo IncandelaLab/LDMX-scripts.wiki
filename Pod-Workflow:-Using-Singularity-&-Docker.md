@@ -29,5 +29,5 @@ Relevant files will be in the tutorial folder.
 ``` 
 singularity run --no-home /home/aminali/ldmx_dev_latest.sif . ldmx fire v3_v13_tskim_pn_config.py
 ```
-4) *WIP* Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
-5) *WIP* Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
+4) **WIP** Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+5) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
