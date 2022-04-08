@@ -13,3 +13,4 @@ You will need to load Singularity every time you connect to Pod. You also need t
 export LDMX_PRODUCTION_IMG=$(pwd -P)/<some_descriptive_name>.sif
 singularity build ${LDMX_PRODUCTION_IMG} docker://<docker-user-name>/<docker-repo-name>:<tag-name>
 ```
+You only need to do this the first time you want to use that Docker image. The `.sif` file will be saved so you can point to it and use it again.
