@@ -25,9 +25,9 @@ You will need to preface any command with the above.
 Relevant files will be in the tutorial folder.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
 2) Connect to Pod and make a `.sif` with that Docker image.
-3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`
+3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`.
 ``` 
 singularity run --no-home /home/aminali/ldmx_dev_latest.sif . ldmx fire v3_v13_tskim_pn_config.py
 ```
-4) *WIP* Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`
-5) *WIP* Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`
+4) *WIP* Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+5) *WIP* Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
