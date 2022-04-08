@@ -1,1 +1,15 @@
-We are not root users at Pod so it's easier for us to run scripts within containers there. **This page assumes you've already made a Docker container with ldmx-sw and have a Pod computing account.**
+We are not root users at Pod so it's easier for us to run scripts within containers there. ***This page assumes you've already made a Docker container with ldmx-sw and have a Pod computing account.***
+
+1) SSH onto Pod and load Singularity
+```
+ssh <Pod_username>@pod-login1.cnsi.ucsb.edu
+#after putting in your password and connecting
+module load singularity
+```
+You will need to load Singularity every time you connect to Pod. You also need to be connected to UCSB's campus network to SSH to Pod so VPN in if you're off-campus.  
+
+2) Make a Singularity image file from your Docker image.
+```
+export LDMX_PRODUCTION_IMG=$(pwd -P)/<some_descriptive_name>.sif
+singularity build ${LDMX_PRODUCTION_IMG} docker://<docker-user-name>/<docker-repo-name>:<tag-name>
+```
