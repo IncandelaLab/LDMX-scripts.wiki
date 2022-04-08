@@ -1,0 +1,1 @@
+Analysis with LDMX can have many moving parts and working on your individual project, you'll likely develop your own workflow to get things done. However, there are a some basic pieces to know that are useful across the board.
