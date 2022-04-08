@@ -1,4 +1,4 @@
-Docker and Singularity are platforms that allow us to use containers/images of software setups. The basic idea is that you create a working environment locally where ldmx-sw is installed and running with all its dependencies. You then bundle that setup into an image that gets saved and pushed to be used in a container elsewhere. We are not root users at Pod so it's easier for us to run scripts within containers there. Included here are instructions for installing ldmx-analysis. *You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
+Docker and Singularity are platforms that allow us to use containers/images of software setups. The basic idea is that you create a working environment locally where ldmx-sw is installed and running with all its dependencies. You then bundle that setup into an image that gets saved and pushed to be used in a container elsewhere. Included here are instructions for installing ldmx-analysis. *You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
 
 ## Making A Docker Container
 ### Install software locally using Docker
