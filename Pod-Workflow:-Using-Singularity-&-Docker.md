@@ -27,7 +27,8 @@ Relevant files will be in the tutorial folder.
 2) Connect to Pod and make a `.sif` with that Docker image.
 3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`.
 ``` 
-singularity run --no-home <filepath_to_your_sif_here> . ldmx fire v3_v13_tskim_pn_config.py
+singularity run --no-home <filepath_to_your_sif_here> . v3_v13_tskim_pn_config.py
 ```
-4) **WIP** Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+4) Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+
 5) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
