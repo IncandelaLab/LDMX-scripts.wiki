@@ -1,7 +1,6 @@
 Docker and Singularity are platforms that allow us to use containers/images of software setups. The basic idea is that you create a working environment locally where ldmx-sw is installed and running with all its dependencies. You then bundle that setup into an image that gets saved and pushed to be used in a container elsewhere. Included here are instructions for installing ldmx-analysis. *You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
 
-## Making A Docker Container
-### Install software locally using Docker
+## Install software locally using Docker
 1) Install Docker if you do not have it already -- https://docs.docker.com/get-docker/  -- and make a Docker account.
 2) Install the version of ldmx-sw that you need (change the tag).
 ```
@@ -31,7 +30,7 @@ ldmx cmake ..
 ldmx make install
 ```
 
-### Push your compiled software as an image to Docker Hub
+## Push your compiled software as an image to Docker Hub
 4) Make `Dockerfile` in the directory containing ldmx-sw. The contents of the file should match below. Check that the `ARG DEV_TAG` is set to the tag you used to install ldmx-sw.
 ```
 ARG DEV_TAG=latest
