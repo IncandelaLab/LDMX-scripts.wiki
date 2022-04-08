@@ -16,7 +16,7 @@
 ### Practice Tutorial for Pod Workflow!
 
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
-#### subheaders in SLAC workflow
+#### *subheaders in SLAC workflow*
 ### subheader for the Tutorial in SLAC
 
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
