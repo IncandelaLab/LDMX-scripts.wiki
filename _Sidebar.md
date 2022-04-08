@@ -15,7 +15,7 @@
 #### *Make a Singularity image file to use*
 ### Practice Tutorial for Pod Workflow!
 
-## [name of SLAC workflow pages]
+## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
 #### subheaders in SLAC workflow pages
 ### subheader for the Tutorial in SLAC
 
