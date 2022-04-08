@@ -6,7 +6,7 @@ Account is created within a few minutes and you should email the current meeting
 
 
 ## Pod Computing Account
-#### http://csc.cnsi.ucsb.edu/acct
+#### https://csc.cnsi.ucsb.edu/acct
 Account is created within a couple days. Job type can be put as "Highly Parallel" and this is currently not funded by NSF.
 
 ## SLAC Account
