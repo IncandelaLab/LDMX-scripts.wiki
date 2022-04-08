@@ -32,10 +32,9 @@ ldmx make install
 ```
 
 ### Push your compiled software as an image to Docker Hub
-4) Make a Dockerfile with contents below
+4) Make `Dockerfile` in the directory containing ldmx-sw. The contents of the file should match below. Check that the `ARG DEV_TAG` is set to the tag you used to install ldmx-sw.
 ```
-# change below to the container you used to install ldmx-sw
-ARG DEV_TAG=upKaons_mod
+ARG DEV_TAG=latest
 FROM ldmx/dev:${DEV_TAG}
 
 # install ldmx-sw into the container at /usr/local
@@ -49,4 +48,9 @@ RUN rm -rf /code/ldmx-sw/build &&\
 COPY ./ldmx-sw/scripts/docker_entrypoint.sh /home/docker_entrypoint.sh
 RUN chmod 755 /home/docker_entrypoint.sh
 ENTRYPOINT ["/home/docker_entrypoint.sh"]
+```
+5) Build and then push the Docker image to Docker Hub.
+```
+docker build . -t <docker_user_name>/<docker_repo_name>:<tag_name>
+docker push <docker_user_name>/<docker_repo_name>:<tag_name>
 ```
