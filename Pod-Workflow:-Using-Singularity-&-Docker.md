@@ -22,3 +22,8 @@ singularity run --no-home /home/aminali/ldmx_dev_latest.sif .
 You will need to preface any command with the above.
 
 ## Practice Tutorial for Pod Workflow!
+1) Install v3.0.0 of ldmx-sw and make a Docker image.
+2) Connect to Pod and make a `.sif` with that Docker image.
+3) *WIP* copy pn file from Amina's directory and .pkl file from somewhere
+4) *WIP* Run BDT eval script on the file
+5) *WIP* make a plot of the evaluated disc vale
