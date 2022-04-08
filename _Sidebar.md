@@ -1,10 +1,10 @@
-## Getting Started
+# Getting Started
 ### [Home](https://github.com/IncandelaLab/LDMX-scripts/wiki)
-[Collaboration-Wide Links](https://github.com/IncandelaLab/LDMX-scripts/wiki#collaboration-wide-links)
+[*Collaboration-Wide Links*](https://github.com/IncandelaLab/LDMX-scripts/wiki#collaboration-wide-links)
 ### [Getting Accounts](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts)
-[Lightweight CERN Account](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#lightweight-cern-account)  
-[Pod Computing Account](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#pod-computing-account)  
-[SLAC Account](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#slac-account)  
+[*Lightweight CERN Account*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#lightweight-cern-account)  
+[*Pod Computing Account*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#pod-computing-account)  
+[*SLAC Account*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#slac-account)  
 ### [Making a Docker Image](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image)
-[Install software locally using Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#install-software-locally-using-docker)  
-[Push your compiled software as an image to Docker Hub](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#push-your-compiled-software-as-an-image-to-docker-hub)  
+[*Install software locally using Docker*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#install-software-locally-using-docker)  
+[*Push your compiled software as an image to Docker Hub*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#push-your-compiled-software-as-an-image-to-docker-hub)  
