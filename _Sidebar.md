@@ -8,7 +8,7 @@
 #### [*SLAC Account*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#slac-account)  
 
 ## [Making a Docker Image](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image)
-#### [*Install software locally using Docker*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#install-software-locally-using-docker)  
+#### [Install software locally using Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#install-software-locally-using-docker)  
 #### [*Push your compiled software as an image to Docker Hub*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image#push-your-compiled-software-as-an-image-to-docker-hub)  
 
 ## [Pod Workflow: Using Singularity & Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-&-Docker)
