@@ -29,6 +29,8 @@ Relevant files will be in the tutorial folder.
 ``` 
 singularity run --no-home <filepath_to_your_sif_here> . v3_v13_tskim_pn_config.py
 ```
-4) Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+4) Flatten the output tree to save only the BDT variables using treeMaker.py in `pyEcalVeto`. 
 
-5) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
+5) Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
+
+6) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
