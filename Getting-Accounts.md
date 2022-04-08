@@ -10,4 +10,4 @@ Account is created within a few minutes and you should email the current meeting
 Account is created within a couple days. Job type can be put as "Highly Parallel" and this is currently not funded by NSF.
 
 ## SLAC Account
-**leaving blank since I don't remember well enough and haven't done this recently**
+***leaving blank since I haven't done this recently or sent out instructions to do this recently... Anthony or Valentina?***
