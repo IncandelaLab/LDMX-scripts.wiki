@@ -25,7 +25,8 @@ You will need to preface any command with the above.
 Relevant files will be in the tutorial folder.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
 2) Connect to Pod and make a `.sif` with that Docker image.
-3) Produce a small trigger-skimmed v13 pn sample using `v3_v13_tskim_pn_config.py`
-
-4) *WIP* Run BDT eval script on the file
-5) *WIP* make a plot of the evaluated disc vale
+3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`
+``` 
+singularity run --no-home /home/aminali/ldmx_dev_latest.sif . ldmx fire v3_v13_tskim_pn_config.py
+```
+4) Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`
