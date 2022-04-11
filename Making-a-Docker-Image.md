@@ -2,7 +2,7 @@ Docker and Singularity are platforms that allow us to use containers/images of s
 
 ## Install software locally using Docker
 1) Install Docker if you do not have it already -- https://docs.docker.com/get-docker/  -- and make a Docker account.
-2) Install the version of ldmx-sw that you need (change the tag).
+2) Install the version of ldmx-sw that you need (change the GitHub branch/tag).
 ```
 git clone -b <insert branch name here> --recursive https://github.com/LDMX-Software/ldmx-sw.git
 source ldmx-sw/scripts/ldmx-env.sh
