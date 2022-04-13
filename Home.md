@@ -7,10 +7,10 @@ Read through the publications below to get a better idea of the experiment itsel
 
 ## GitHub Links
 The GitHub links below contain most of the software that you will be using for your studies, as well as basic documentation.
-* https://github.com/IncandelaLab/LDMX-scripts/wiki/Home
-* https://ldmx-software.github.io/docs
 * https://github.com/IncandelaLab/LDMX-scripts
 * https://github.com/LDMX-Software/ldmx-sw
+* https://github.com/IncandelaLab/LDMX-scripts/wiki/Home
+* https://ldmx-software.github.io/docs
 
 ## Miscellaneous Links
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment
