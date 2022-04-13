@@ -1,6 +1,8 @@
 # Getting Started
 ## [Home](https://github.com/IncandelaLab/LDMX-scripts/wiki)
-#### *Collaboration-Wide Links*
+#### *Publications*
+#### *GitHub Links*
+#### *Miscellaneous Links*
 
 ## [Getting Accounts](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts)
 #### *Lightweight CERN Account*  
