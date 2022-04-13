@@ -1,16 +1,16 @@
 Analysis with LDMX can have many moving parts, and you'll likely develop your own workflow to get things done while working on your own projects. However, there are many basic pieces of information that you may find useful across the board! The pages of this wiki should help ease you into starting up analysis with LDMX.
 
-### Publications
+## Publications
 Read through the publications below to get a better idea of the experiment itself. The first paper is very comprehensive, so you shouldn't expect to understand everything right away. A good rule of thumb is to focus on sections I-IV, as well as sections V.E-V.H.
 * https://arxiv.org/abs/1808.05219
 * https://arxiv.org/abs/1912.05535
 
-### GitHub Links
+## GitHub Links
 The GitHub links below contain most of the software that you will be using for your studies, as well as basic documentation.
 * https://github.com/IncandelaLab/LDMX-scripts/wiki/Home
 * https://ldmx-software.github.io/docs
 * https://github.com/IncandelaLab/LDMX-scripts
 * https://github.com/LDMX-Software/ldmx-sw
 
-### Miscellaneous Links
+## Miscellaneous Links
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment
