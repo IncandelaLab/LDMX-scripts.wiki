@@ -10,12 +10,12 @@
 #### *SLAC Computing Account*  
 
 ## [Making a Docker Image](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image)
-### Install software locally using Docker
-#### *Push your compiled software as an image to Docker Hub*
+#### *Install Software Locally Using Docker*
+#### *Push Compiled Software as an Image to Docker Hub*
 
-## [Pod Workflow: Using Singularity & Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-&-Docker)
-#### *Make a Singularity image file to use*
-### Practice Tutorial for Pod Workflow!
+## [Pod Workflow: Using Singularity and Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-&-Docker)
+#### *Make a Singularity Image File*
+#### *Tutorial for Pod Workflow*
 
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
 #### *subheaders in SLAC workflow*
