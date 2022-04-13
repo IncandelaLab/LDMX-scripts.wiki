@@ -1,7 +1,7 @@
 Much of our work is done on computing clusters, either here at UCSB or over at SLAC, and we use Indico agendas for meetings to discuss progress. This means you'll need a lightweight CERN account and possibly a Pod/SLAC computing account.
 
 ## Lightweight CERN Account
-***https://account.cern.ch/account/Externals/***
+***https://account.cern.ch/account/Externals***
 
 It should only take a few minutes to set up a lightweight CERN account. Once you have an account, you should email the current meeting organizer to add you to the Indico agenda.
 
