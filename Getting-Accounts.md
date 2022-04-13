@@ -8,7 +8,6 @@ It should only take a few minutes to set up a lightweight CERN account. Once you
 ## Pod Computing Account
 Account registration here: https://csc.cnsi.ucsb.edu/acct
 
-You can expect to have an account set up within a couple of days following the completion of the form. If the form asks for a "Job Type", you can just put down "Highly Parallel". Also, this project is not currently receiving funding from the NSF.
+You can expect to have an account set up within a couple of days following the completion of the form. If the form asks for a "Job Type", you can just put down "Highly Parallel". This project is not currently receiving funding from the NSF.
 
 ## SLAC Computing Account
-*leaving blank since I haven't done this recently or sent out instructions to do this recently... Anthony or Valentina?*
