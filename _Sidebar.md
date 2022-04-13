@@ -7,7 +7,7 @@
 ## [Getting Accounts](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts)
 #### *Lightweight CERN Account*  
 #### *Pod Computing Account*  
-#### *SLAC Account*  
+#### *SLAC Computing Account*  
 
 ## [Making a Docker Image](https://github.com/IncandelaLab/LDMX-scripts/wiki/Making-a-Docker-Image)
 ### Install software locally using Docker
