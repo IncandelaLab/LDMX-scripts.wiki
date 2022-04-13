@@ -1,4 +1,4 @@
-Much of the work is done on computing clusters, either here at UCSB or over at SLAC, and we use Indico agendas for meetings to discuss progress. This means you'll definitely need a lightweight CERN account and possibly a Pod/SLAC computing account.
+Much of the work is done on computing clusters, either here at UCSB or over at SLAC, and we use Indico agendas for meetings to discuss progress. This means you'll need a lightweight CERN account and possibly a Pod/SLAC computing account.
 
 ## Lightweight CERN Account
 ***https://account.cern.ch/account/Externals/***
