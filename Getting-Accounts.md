@@ -8,11 +8,12 @@ It should only take a few minutes to set up a lightweight CERN account. Once you
 ## Pod Computing Account
 Account registration here: https://csc.cnsi.ucsb.edu/acct
 
-You can expect to have an account set up within a couple of days following the completion of the form. If the form asks for a "Job Type", you can just put down "Highly Parallel". This project is not currently receiving funding from the NSF.
+You can expect to have an account set up within a couple of days following the completion of the form. Select "Highly Parallel" from the dropdown menu where the form asks for a job type. This project is not currently receiving funding from the NSF.
 
 ## SLAC Computing Account
 Account registration instructions here: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start
 
 Setting up a SLAC computing account is a bit of an involved process and will take some patience.
 1. Start by registering as a new user with SLUO here: https://oraweb4.slac.stanford.edu/apex/epnprod/f?p=134:1
+Select "Heavy Photon Search" from the dropdown menu where the form asks you to specify which experiment you will be working on. You should list Tim Nelson as the SLAC spokesperson who will confirm your information, so make sure to give them a heads-up via email at tknelson@SLAC.Stanford.EDU.
 2. 
