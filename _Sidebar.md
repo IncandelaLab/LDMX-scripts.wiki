@@ -14,8 +14,8 @@
 #### *Push Compiled Software as an Image to Docker Hub*
 
 ## [Pod Workflow: Using Singularity and Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-&-Docker)
-### Make a Singularity Image File
-#### *Tutorial for Pod Workflow*
+#### *Make a Singularity Image File*
+### Tutorial for Pod Workflow
 
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
 #### *subheaders in SLAC workflow*
