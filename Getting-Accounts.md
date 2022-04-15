@@ -11,3 +11,6 @@ Account registration here: https://csc.cnsi.ucsb.edu/acct
 You can expect to have an account set up within a couple of days following the completion of the form. If the form asks for a "Job Type", you can just put down "Highly Parallel". This project is not currently receiving funding from the NSF.
 
 ## SLAC Computing Account
+Account registration instructions here: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start
+
+Setting up a SLAC account can take anywhere from a few weeks to a month depending on processing times. Make sure to have your SLUO set up first before filling out the computing account request form (You will need to have your SID ready to fill out the form). 
