@@ -13,4 +13,6 @@ You can expect to have an account set up within a couple of days following the c
 ## SLAC Computing Account
 Account registration instructions here: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start
 
-Setting up a SLAC account can take anywhere from a few weeks to a month depending on processing times. Make sure to have your SLUO set up first before filling out the computing account request form (You will need to have your SID ready to fill out the form). 
+Setting up a SLAC computing account is a bit of an involved process and will take some patience.
+1. Start by registering as a new user with SLUO here: https://oraweb4.slac.stanford.edu/apex/epnprod/f?p=134:1
+2. 
