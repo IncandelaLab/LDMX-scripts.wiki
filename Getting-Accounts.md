@@ -14,6 +14,8 @@ You can expect to have an account set up within a couple of days following the c
 Account registration instructions here: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start
 
 Setting up a SLAC computing account is a bit of an involved process and will take some patience.
+
 1. Start by registering as a new user with SLUO here: https://oraweb4.slac.stanford.edu/apex/epnprod/f?p=134:1
 Select "Heavy Photon Search" from the dropdown menu where the form asks you to specify which experiment you will be working on. You should list Tim Nelson as the SLAC spokesperson who will confirm your information, so make sure to give them a heads-up via email at tknelson@slac.stanford.edu.
-2. Once your user request has been processed with SLUO, fill out the Computing Account Request Form here: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start?preview=/228305101/283673288/Computer_Account_Request_Form.pdf
+2. Once your user request has been processed with SLUO, fill out the Computing Account Request Form here and send it to Tim Nelson: https://confluence.slac.stanford.edu/display/MME/Confluence+and+SLAC+Account+quick-start?preview=/228305101/283673288/Computer_Account_Request_Form.pdf
+To 
