@@ -1,5 +1,5 @@
 We are not root users at Pod so it's easier for us to run scripts within containers there. ***This page assumes you've already made a Docker container with ldmx-sw and have a Pod computing account.***
-## Make a Singularity image file to use
+## Make a Singularity Imae File
 1) SSH onto Pod and load Singularity
 ```
 ssh <Pod_username>@pod-login1.cnsi.ucsb.edu
@@ -21,7 +21,7 @@ singularity run --no-home /home/aminali/ldmx_dev_latest.sif .
 ```
 You will need to preface any command with the above.
 
-## Practice Tutorial for Pod Workflow!
+## Tutorial for Pod Workflow
 Relevant files will be in the tutorial folder.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
 2) Connect to Pod and make a `.sif` with that Docker image.
