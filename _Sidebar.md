@@ -17,8 +17,6 @@
 #### *Make a Singularity Image File*
 ### Tutorial for Pod Workflow
 
-## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
-#### *subheaders in SLAC workflow*
-### subheader for the Tutorial in SLAC
+## [Installing LDMX Software at SLAC](https://github.com/IncandelaLab/LDMX-scripts/wiki/Installing-LDMX-Software-at-SLAC)
 
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
