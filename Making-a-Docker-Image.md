@@ -30,7 +30,7 @@ ldmx cmake ..
 ldmx make install
 ```
 
-## Push your compiled software as an image to Docker Hub
+## Push Compiled Software as an Image to Docker Hub
 4) Make `Dockerfile` in the directory containing ldmx-sw. The contents of the file should match below. Check that the `ARG DEV_TAG` is set to the tag you used to install ldmx-sw.
 ```
 ARG DEV_TAG=latest
