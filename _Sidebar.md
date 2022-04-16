@@ -13,7 +13,7 @@
 ### Install Software Locally Using Docker
 #### *Push Compiled Software as an Image to Docker Hub*
 
-## [Pod Workflow: Using Singularity and Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-&-Docker)
+## [Pod Workflow: Using Singularity and Docker](https://github.com/IncandelaLab/LDMX-scripts/wiki/Pod-Workflow:-Using-Singularity-and-Docker)
 #### *Make a Singularity Image File*
 ### Tutorial for Pod Workflow
 
