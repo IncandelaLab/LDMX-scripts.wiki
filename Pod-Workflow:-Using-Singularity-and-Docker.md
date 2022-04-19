@@ -25,12 +25,16 @@ You will need to preface any command with the above.
 Relevant files will be in the tutorial folder.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
 2) Connect to Pod and make a `.sif` with that Docker image.
-3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`.
+3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`. This should run for about 5 minutes and outputs `100k_pn_testprod.root` when done.
 ``` 
 singularity run --no-home <filepath_to_your_sif_here> . v3_v13_tskim_pn_config.py
 ```
-4) Flatten the output tree to save only the BDT variables using treeMaker.py in `pyEcalVeto`. 
-**WIP** need to run the workflow on pod
-5) Run the v3 Gabrielle BDT on the output file using the pkl file in `TutorialFiles`.
-**WIP** need to run the workflow on pod
+4) Flatten the output tree to save only the BDT variables using `gabrielle_treeMaker.py` in `TutorialFiles`. Note that the script uses `ROOTmanager.py` so you need that in your working directory as well. This should finish near instantly and outputs `100k_pn_flatout.root` when done.
+```
+singularity run --no-home <filepath_to_your_sif_here> . gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
+```
+5) Apply the v3 Gabrielle BDT on the output file using `gabrielle_bdtEval.py` and the pkl file in `TutorialFiles`. Note that the script uses `ROOTmanager.py` and `gabrielle_treeMaker.py` so you need both in your working directory as well. This should finish near instantly and outputs `100k_pn_flatout.root` when done.
+```
+singularity run --no-home <filepath_to_your_sif_here> . gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
+```
 6) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
