@@ -39,7 +39,7 @@ ldmx make install
 
 1) Start by ```pip``` installing ```numpy```, ```matplotlib```, and ```xgboost``` to your user directory.
 
-2) Clone the LDMX-scripts repository. You may be asked to enter your GitHub username and password.
+2) Clone the LDMX-scripts repository.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
 git clone https://github.com/IncandelaLab/LDMX-scripts.git
