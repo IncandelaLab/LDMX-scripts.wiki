@@ -21,4 +21,6 @@
 ### Installing ldmx-sw
 #### *Installing LDMX-scripts and Dependencies*
 
+## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
+
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
