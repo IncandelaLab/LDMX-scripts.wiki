@@ -42,5 +42,5 @@ ldmx make install
 2) Clone the LDMX-scripts repository. You may be asked to enter your GitHub username and password.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
-
+git clone https://github.com/IncandelaLab/LDMX-scripts.git
 ```
