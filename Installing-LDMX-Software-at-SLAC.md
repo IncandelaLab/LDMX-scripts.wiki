@@ -10,9 +10,10 @@ scl enable devtoolset-8 bash
 cd /nfs/slac/g/ldmx/users/<USER>
 ```
 
-2) Make a directory to host your workspace and clone the LDMX-Software repository with ```git clone```. Don't forget the ```--recursive``` tag! For this tutorial, we'll be installing v3.0.0 of the software which is the most stable version for which we have plenty of samples. In principle though, you can install any version of the software with the ```-b``` tag.
+2) Make a directory to host your workspace and clone the LDMX-Software repository. Don't forget the ```--recursive``` tag! For this tutorial, we'll be installing v3.0.0 which is the most stable version of the software for which we have plenty of samples. In principle though, you can install any version of the software with the ```-b``` tag.
 ```
-mkdir ldmx-sw-tutorial
+mkdir ldmx-sw-v3.0.0
+cd ldmx-sw-v3.0.0
 git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
 ```
 
@@ -21,4 +22,15 @@ git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
 source ldmx-sw/scripts/ldmx-env.sh
 ```
 
-4) 
+4) Make a build directory and configure the build.
+```
+cd ldmx-sw
+mkdir build
+cd build
+ldmx cmake ..
+```
+
+5) Build and install ldmx-sw. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should be installed correctly.
+```
+ldmx make install -j5
+```
