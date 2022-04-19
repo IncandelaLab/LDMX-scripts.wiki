@@ -1,1 +1,1 @@
-Sample text
+This is a tutorial that will walk you through setting up your workspace at SLAC.
