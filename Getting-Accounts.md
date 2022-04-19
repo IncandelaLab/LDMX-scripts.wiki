@@ -6,7 +6,7 @@ Access the account registration form [here](https://account.cern.ch/account/Exte
 
 ## Pod Computing Account
 
-Access the account registration form [here](https://csc.cnsi.ucsb.edu/acct). You can expect to have an account set up within a couple of days following the completion of the form. Select "Highly Parallel" from the dropdown menu where the form asks for a job type. This project is not currently receiving funding from the NSF.
+Access the account registration form [here](https://csc.cnsi.ucsb.edu/acct). You can expect to have an account set up within a couple of days following the completion of the form. Select "Highly Parallel" from the menu where the form asks for a job type. This project is not currently receiving funding from the NSF.
 
 ## SLAC Computing Account
 
