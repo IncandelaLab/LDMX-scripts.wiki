@@ -18,5 +18,7 @@
 ### Tutorial for Pod Workflow
 
 ## [Installing LDMX Software at SLAC](https://github.com/IncandelaLab/LDMX-scripts/wiki/Installing-LDMX-Software-at-SLAC)
+### Installing ldmx-sw
+#### *Installing LDMX-scripts and Dependencies*
 
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
