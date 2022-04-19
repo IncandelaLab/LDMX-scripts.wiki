@@ -32,9 +32,12 @@ ldmx cmake ..
 
 5) Build and install ldmx-sw. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should be installed correctly.
 ```
-ldmx make install -j5
+ldmx make install
 ```
 
-## Installing LDMX-scripts
+## Installing LDMX-scripts and Dependencies
 
-1)
+1) Start by ```pip``` installing ```numpy```, ```matplotlib```, and ```xgboost``` to your workspace.
+
+2) 
+
