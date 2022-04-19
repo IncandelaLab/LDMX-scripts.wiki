@@ -30,7 +30,7 @@ cd build
 ldmx cmake ..
 ```
 
-5) Build and install ldmx-sw. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should be installed correctly.
+5) Build and install ldmx-sw. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should install correctly.
 ```
 ldmx make install
 ```
@@ -39,7 +39,7 @@ ldmx make install
 
 1) Start by ```pip``` installing ```numpy```, ```matplotlib```, and ```xgboost``` to your user directory.
 
-2) Clone the LDMX-scripts repository.
+2) Then just clone the LDMX-scripts repository.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
 git clone https://github.com/IncandelaLab/LDMX-scripts.git
