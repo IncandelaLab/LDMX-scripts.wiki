@@ -10,7 +10,7 @@ scl enable devtoolset-8 bash
 cd /nfs/slac/g/ldmx/users/<USER>
 ```
 
-2) Make a directory to host your workspace and clone the LDMX-Software repository with ```git clone```. Do not forget the ```--recursive``` tag!
+2) Make a directory to host your workspace and clone the LDMX-Software repository with ```git clone```. Do not forget the ```--recursive``` tag! For this tutorial, we'll be installing v3.0.0 of the software which is the most stable version for which we have plenty of samples. In principle though, you can install any version of the software with the ```-b``` tag.
 ```
 mkdir ldmx-sw-tutorial
 git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
