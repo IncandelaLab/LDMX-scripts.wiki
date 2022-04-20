@@ -22,19 +22,19 @@ singularity run --no-home /home/aminali/ldmx_dev_latest.sif .
 You will need to preface any command with the above.
 
 ## Tutorial for Pod Workflow
-Relevant files will be in the tutorial folder.
+All relevant files will be in `TutorialFiles`. Some of these files are modified versions of `pyEcalVeto` scripts.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
 2) Connect to Pod and make a `.sif` with that Docker image.
-3) Produce a small trigger-skimmed v13 pn sample using the config file in `TutorialFiles`. This should run for about 5 minutes and outputs `100k_pn_testprod.root` when done.
+3) Produce a small trigger-skimmed v13 pn sample using the config file. This should run for about 5 minutes and outputs `100k_pn_testprod.root` when done.
 ``` 
 singularity run --no-home <filepath_to_your_sif_here> . v3_v13_tskim_pn_config.py
 ```
-4) Flatten the output tree to save only the BDT variables using `gabrielle_treeMaker.py` in `TutorialFiles`. Note that the script uses `ROOTmanager.py` so you need that in your working directory as well. This should finish near instantly and outputs `100k_pn_flatout.root` when done.
+4) Flatten the output tree to save only the BDT variables using `gabrielle_treeMaker.py`. Note that the script uses `ROOTmanager.py` so you need that in your working directory as well. This should finish near instantly and outputs `100k_pn_flatout.root` when done.
 ```
-singularity run --no-home <filepath_to_your_sif_here> . gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
+singularity run --no-home <filepath_to_your_sif_here> . python3 gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
 ```
-5) Apply the v3 Gabrielle BDT on the output file using `gabrielle_bdtEval.py` and the pkl file in `TutorialFiles`. Note that the script uses `ROOTmanager.py` and `gabrielle_treeMaker.py` so you need both in your working directory as well. This should finish near instantly and outputs `100k_pn_flatout.root` when done.
+5) Apply the v3 Gabrielle BDT on the output file using `gabrielle_bdtEval.py` and the pkl file. Note that the script uses `ROOTmanager.py` and `gabrielle_treeMaker.py` so you need both in your working directory as well. This should finish near instantly and outputs `100k_pn_evalout.root` when done.
 ```
-singularity run --no-home <filepath_to_your_sif_here> . gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
+singularity run --no-home <filepath_to_your_sif_here> . python3 gabrielle_bdtEval.py -i <filepath_to_100k_pn_flatout.root_here> -o <filepath_to_output_directory> -g 100k_pn_evalout
 ```
-6) **WIP** Produce a plot of the BDT discriminator value using the plotting script in `TutorialFiles`.
+6) **WIP** Produce a plot of the BDT discriminator value using the plotting script.
