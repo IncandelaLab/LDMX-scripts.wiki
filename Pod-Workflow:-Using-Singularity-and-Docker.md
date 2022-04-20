@@ -37,4 +37,3 @@ singularity run --no-home <filepath_to_your_sif_here> . python3 gabrielle_treeMa
 ```
 singularity run --no-home <filepath_to_your_sif_here> . python3 gabrielle_bdtEval.py -i <filepath_to_100k_pn_flatout.root_here> -o <filepath_to_output_directory> -g 100k_pn_evalout
 ```
-6) **WIP** Produce a plot of the BDT discriminator value using the plotting script.
