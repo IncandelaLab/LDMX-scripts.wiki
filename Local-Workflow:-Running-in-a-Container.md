@@ -1,4 +1,4 @@
-In using the Pod workflow, many of your edits and changes begin locally.  It's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run things locally.  
+In using the Pod workflow, many of your edits and changes begin locally.  It's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run a script on your own computer. 
 
 ## Setup a New Terminal Window
 Most of the workflow is the same as Pod or SLAC but there are a few key things to remember.
