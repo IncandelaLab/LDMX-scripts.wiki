@@ -21,6 +21,9 @@ singularity run --no-home /home/aminali/ldmx_dev_latest.sif .
 ```
 You will need to preface any command with the above.
 
+## Submitting Batch Jobs
+*work in progress section, forgot this may be relevant in the future* 😅
+
 ## Tutorial for Pod Workflow
 All relevant files will be in `TutorialFiles`. Some of these files are modified versions of `pyEcalVeto` scripts.
 1) Install v3.0.0 of ldmx-sw and make a Docker image.
