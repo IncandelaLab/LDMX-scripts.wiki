@@ -5,7 +5,7 @@ Most of the workflow is the same as Pod or SLAC but there are a few key things t
 1) You have Docker installed and running.
 2) You have sourced the `ldmx-env.sh` script in your terminal already. Every time you open a new terminal, you must do this step again.
 3) You have the correct image pulled.  
-> If you've built your own image locally and want to use it, you can change the environment variable `LDMX_DOCKER_TAG` to `<docker_user_name>/<docker_repo_name>:<tag_name>` to use it.  
+If you've built your own image locally and want to use it, you can change the environment variable `LDMX_DOCKER_TAG` to `<docker_user_name>/<docker_repo_name>:<tag_name>` to use it.  
 4) You preface your commands with `ldmx` to run them inside the container.  
 
 Here is a typical sequence of commands to get yourself ready to run things in a new terminal window.
