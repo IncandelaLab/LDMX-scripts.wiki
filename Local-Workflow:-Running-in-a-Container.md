@@ -13,7 +13,7 @@ Here is a typical sequence of commands to get yourself ready to run things in a 
 ```
 cd <directory_with_ldmx-sw>
 source ldmx-sw/scripts/ldmx-env.sh
-ldmx config                                           #optional but good practice to know what container you'll use
+ldmx config                                           #optional, good practice to know what container you'll use
 ldmx pull [dev/pro/local] <insert tag name here>      #optional, changes container you'll use
 export LDMX_DOCKER_TAG="<docker_user_name>/<docker_repo_name>:<tag_name>"      #optional, changes to non-ldmx container
 ```
