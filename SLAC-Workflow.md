@@ -1,1 +1,1 @@
-Sample text
+In the past, much of our analysis was done either through direct changes to the software or through the kickstart repository `ldmx-analysis`. Frequent software changes made this workflow untenable, so a Python-based analysis framework emerged within our group in the interest of being more or less immune to chaotic development periods. This tutorial will walk you through analyzing a collection of input files using `pyEcalVeto`.
