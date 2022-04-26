@@ -35,4 +35,6 @@ optional arguments:
   -m MAXEVENTS, --max MAXEVENTS
                         max events to run over for EACH group
 ```
-Let's parse through this. The `--batch` flag tells the script whether or not to submit the analysis as a batch job. This is useful for when we have a large number of files to run over. The `--sep` flag tells the script whether or not to separate events by fiducial category. The `-i` and `--indirs` flags are for specifying inputs either as a list of files or as a list of directories containing files to run over. The `-g` flag is for specifying names that we want to assign to each file group. 
+Let's parse through this. `--batch` tells the script whether or not to submit the analysis as a batch job. This is useful for when we have a large number of files to run over. `--sep` tells the script whether or not to separate events by fiducial category. `-i` and `--indirs` are for specifying inputs either as a list of files or as a list of directories containing files to run over. `-g` is for specifying the names that we want to assign to each file group. `-o` is for specifying outputs, again either as a list of files or as a list of directories. `--notlist` just streamlines the code structure under the hood, so we don't need to worry about it much. `-s` is for specifying which event to start at and `-m` is for specifying how many events to run over for each file group.
+
+2) 
