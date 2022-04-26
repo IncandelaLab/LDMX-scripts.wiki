@@ -26,6 +26,7 @@
 #### *Installing LDMX-scripts and Dependencies*
 
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
-#### *Installing LDMX-scripts and Dependencies*
+#### *Processing ROOT Files Interactively*
+#### *Submitting Batch Jobs*
 
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
