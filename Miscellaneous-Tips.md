@@ -1,2 +1,2 @@
 An assortment of miscellaneous things that can be confusing at first but aren't specifically related to any workflow.
-* Use the ```-j``` tag when doing ```ldmx make install``` to expedite the process. A recommended setting is ```-j2```, but you could go higher. Do keep the setting below ```-j10```
+* Use the `-j` flag when doing `ldmx make install` to expedite the process. A recommended setting is `-j2`, but you could go higher. Do keep the setting below `-j10`
