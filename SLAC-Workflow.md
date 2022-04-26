@@ -9,7 +9,7 @@ cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
 ldmx python3 $PWD/treeMaker.py --help
 mkdir outputs
 ```
-The second command above should have brought up some useful information on how to use the script. You can read more about what each argument does in the README.
+The second command above should have brought up some useful information on how to use the script. You can read more about what each argument does in the `pyEcalVeto` README.
 
 2) Now we'll have the analysis script run over each file directory and output the results from the first 1000 events of each file group. We'll also label each file group by process. The following command does all of this.
 ```
