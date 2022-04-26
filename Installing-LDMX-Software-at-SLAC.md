@@ -17,10 +17,7 @@ cd ldmx-sw-v3.0.0
 git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
 ```
 
-3) Set up the environment by sourcing the setup script. You'll need to source this script every time you open up a new terminal.
-```
-source ldmx-sw/scripts/ldmx-env.sh
-```
+3) Set up the environment by sourcing the setup script with `source ldmx-sw/scripts/ldmx-env.sh`. You'll need to source this script every time you open up a new terminal.
 
 4) Make a build directory and configure the build.
 ```
@@ -30,10 +27,7 @@ cd build
 ldmx cmake ..
 ```
 
-5) Build and install ldmx-sw. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should install correctly.
-```
-ldmx make install
-```
+5) Build and install ldmx-sw with `ldmx make install`. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should install correctly.
 
 ## Installing LDMX-scripts and Dependencies
 
