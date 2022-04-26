@@ -17,7 +17,7 @@ ldmx python3 $PWD/treeMaker.py --indirs $PWD/../TutorialFiles/inputs/0.001 $PWD/
 ```
 Once the script finishes processing the files, you can go ahead and delete the newly created scratch directory manually. Sometimes it isn't able to do this on its own, but this will hopefully be fixed in the future.
 
-3) Navigate to the output directory and open up the 1MeV signal file in ROOT. Let's examine the number of reconstructed hits read out by the detector.
+3) Navigate to the output directory and open up the 0.001 GeV signal file in ROOT. Let's examine the number of reconstructed hits read out by the detector.
 ```
 cd outputs
 root 0.001_unsorted.root
