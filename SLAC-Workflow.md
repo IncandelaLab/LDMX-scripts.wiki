@@ -16,3 +16,10 @@ The second command above should have brought up some useful information on how t
 ldmx python3 $PWD/treeMaker.py --indirs $PWD/../TutorialFiles/inputs/0.001 $PWD/../TutorialFiles/inputs/0.01 $PWD/../TutorialFiles/inputs/0.1 $PWD/../TutorialFiles/inputs/1.0 $PWD/../TutorialFiles/inputs/bkg -g 0.001 0.01 0.1 1.0 bkg -o $PWD/outputs $PWD/outputs $PWD/outputs $PWD/outputs $PWD/outputs -m 1000
 ```
 Once the script finishes processing the files, you can go ahead and delete the newly created scratch directory manually. Sometimes it isn't able to do this on its own, but this will hopefully be fixed in the future.
+
+3) Navigate to the output directory and open up the 1MeV signal file in ROOT. Let's examine the number of reconstructed hits read out by the detector.
+```
+cd outputs
+root 0.001_unsorted.root
+new TBrowser()
+```
