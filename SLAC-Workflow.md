@@ -23,5 +23,6 @@ cd outputs
 root 0.001_unsorted.root
 new TBrowser()
 ```
-Browse the file and look for the leaf "nReadoutHits" under the EcalVeto branch. It should be the first leaf. After selecting this leaf, you should see the following histogram of values.
+Browse through the file and select the leaf "nReadoutHits" under the EcalVeto branch. It should be the first leaf. If all went well, you should see the following histogram of values.
+
 ![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/Images/nReadoutHits_ROOT.png)
