@@ -1,6 +1,6 @@
 In the past, our analysis was done either through direct changes to the software or through the kickstart repository `ldmx-analysis`. Frequent software changes made this workflow untenable, so a Python-based analysis framework emerged within our group to hopefully be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files using `pyEcalVeto`.
 
-**NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This section will be updated once this is done.
+**NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
 
 ## Processing ROOT Files Interactively
 1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examining `treeMaker.py`. This is the script that we'll use to analyze the files. Let's also make a directory to hold whatever gets output later.
