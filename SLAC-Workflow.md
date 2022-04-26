@@ -23,3 +23,4 @@ cd outputs
 root 0.001_unsorted.root
 new TBrowser()
 ```
+You should see the following histogram of values when you select nReadoutHits under EcalVeto.
