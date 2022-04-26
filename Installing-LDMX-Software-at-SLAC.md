@@ -1,7 +1,5 @@
 This is a tutorial that will walk you through setting up your workspace at SLAC.
-
 ## Installing ldmx-sw
-
 1) Start by logging in to a CentOS machine at SLAC and navigating to your user directory. You'll need to enable the developer's toolset every time you log in.
 ```
 ssh -XY <USER>@centos7.slac.stanford.edu
@@ -24,9 +22,7 @@ cd build
 ldmx cmake ..
 ```
 5) Build and install ldmx-sw with `ldmx make install`. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should install correctly.
-
 ## Installing LDMX-scripts and Dependencies
-
 1) Start by `pip` installing `numpy`, `matplotlib`, and `xgboost` to your user directory.
 2) Then just clone the `LDMX-scripts` repository.
 ```
