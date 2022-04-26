@@ -3,12 +3,13 @@ In the past, our analysis was done either through direct changes to the software
 **NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This section will be updated once this is done.
 
 ## Processing ROOT Files Interactively
-1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examining `treeMaker.py`. This is the script that we'll use to analyze the files.
+1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examining `treeMaker.py`. This is the script that we'll use to analyze the files. Let's also make a directory to hold whatever gets output later.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
 ldmx python3 $PWD/treeMaker.py --help
+mkdir outputs
 ```
-The last command above should bring up some useful information on how to use the script. You can read more about what each argument does in the README. Let's also make a directory with `mkdir outputs` to hold whatever gets output.
+The second command above should have brought up some useful information on how to use the script. You can read more about what each argument does in the README.
 
 2) Now we'll have the analysis script run over each file directory and output the results from the first 1000 events of each file group. We'll also label each file group by process. The following command does all of this.
 ```
