@@ -17,7 +17,7 @@ cd ldmx-sw-v3.0.0
 git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
 ```
 
-3) Set up the environment by sourcing the setup script with `source ldmx-sw/scripts/ldmx-env.sh`. You'll need to source this script every time you open up a new terminal.
+3) Set up the environment with `source ldmx-sw/scripts/ldmx-env.sh`. You'll need to source this script every time you open up a new terminal.
 
 4) Make a build directory and configure the build.
 ```
