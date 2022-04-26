@@ -10,7 +10,7 @@ scl enable devtoolset-8 bash
 cd /nfs/slac/g/ldmx/users/<USER>
 ```
 
-2) Make a directory to host your workspace and clone the LDMX-Software repository. Don't forget the `--recursive` tag! For this tutorial, we'll be installing v3.0.0 which is the most stable version of the software for which we have plenty of samples. In principle though, you can install any version of the software with the `-b` tag.
+2) Make a directory to host your workspace and clone the LDMX-Software repository. For this tutorial, we'll be installing v3.0.0 which is the most stable version of the software for which we have plenty of samples. In principle though, you can install any version of the software with the `-b` flag. Also, don't forget the `--recursive` flag when cloning the repository!
 ```
 mkdir ldmx-sw-v3.0.0
 cd ldmx-sw-v3.0.0
