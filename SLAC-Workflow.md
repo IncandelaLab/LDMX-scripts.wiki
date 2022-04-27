@@ -3,7 +3,7 @@ In the past, our analysis was done either through direct changes to the software
 **NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
 
 ## Processing ROOT Files Interactively
-1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examine `treeMaker.py`. This script processes each event and calculates a whole slew of kinematic variables, some of which we feed to a machine learning algorithm called a boosted decision tree. For now, though, we'll use this script to analyze the files. Let's also make a directory to hold whatever gets output later.
+1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examine `treeMaker.py`. This script processes each event and calculates a whole slew of kinematic variables, some of which we feed to a machine learning algorithm called a boosted decision tree. For now, though, we'll just use this script to analyze the files. Let's also make a directory to hold whatever gets output later.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
 ldmx python3 treeMaker.py --help
