@@ -3,13 +3,13 @@ In the past, our analysis was done either through direct changes to the software
 **NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
 
 ## Processing ROOT Files Interactively
-1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examine `treeMaker.py`. This script processes each event and calculates a whole slew of kinematic variables, some of which we feed to a machine learning algorithm called a boosted decision tree. For now, we'll just use this script to analyze the files. Let's also make a directory to hold whatever gets output later.
+1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to `pyEcalVeto` and examine `treeMaker.py`. This script processes each event and calculates a whole slew of kinematic variables, some of which we feed to a machine learning algorithm called a boosted decision tree. For now, we'll just use this script to analyze the files we've been given. Let's also make a directory to hold whatever gets output later.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
 ldmx python3 treeMaker.py --help
 mkdir outputs
 ```
-The second command above should have brought up some useful information on how to use the script. You can read more about what each argument does in the `pyEcalVeto` README.
+The second command should have brought up some useful information on how to use the script. You can read more about what each argument does in the readme.
 
 2) Now we'll have the analysis script run over each file and output the results from the first 500 events of each file. We'll also label each output file by its process. The following command does all of this.
 ```
@@ -23,6 +23,6 @@ cd outputs
 root 0.001_unsorted.root
 new TBrowser()
 ```
-Browse through the file and select the leaf "nReadoutHits" under the EcalVeto branch. It should be the first leaf. If all proceeds as expected, you should see the following histogram.
+Browse through the file and select the nReadoutHits leaf under the EcalVeto branch. It should be the first leaf. If all proceeds as expected, you should see the following histogram.
 
 ## Submitting Batch Jobs
