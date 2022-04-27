@@ -25,4 +25,6 @@ new TBrowser()
 ```
 Browse through the file and select the nReadoutHits leaf under the EcalVeto branch. It should be the first leaf. If all proceeds as expected, you should see the following histogram.
 
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_hist.png)
+
 ## Submitting Batch Jobs
