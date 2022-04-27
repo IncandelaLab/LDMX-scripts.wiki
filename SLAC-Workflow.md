@@ -6,7 +6,7 @@ In the past, our analysis was done either through direct changes to the software
 1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to the directory containing `pyEcalVeto` and examining `treeMaker.py`. This is the script that we'll use to analyze the files. Let's also make a directory to hold whatever gets output later.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
-ldmx python3 $PWD/treeMaker.py --help
+ldmx python3 treeMaker.py --help
 mkdir outputs
 ```
 The second command above should have brought up some useful information on how to use the script. You can read more about what each argument does in the `pyEcalVeto` README.
