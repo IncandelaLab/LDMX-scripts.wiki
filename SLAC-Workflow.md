@@ -72,6 +72,5 @@ ldmx python3 plotVariables.py $PWD/../TutorialFiles/plotting_template.py
 scp -r <USER>@centos7.slac.stanford.edu:/nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto/plots <LOCAL_DESTINATION>
 <ENTER_PASSWORD>
 ```
-If all goes as expected, you should find the following images downloaded to your specified location.
-
+If all goes as expected, you should find the following images downloaded to whatever location you specified.
 
