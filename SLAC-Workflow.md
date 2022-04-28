@@ -17,7 +17,7 @@ ldmx python3 treeMaker.py -i $PWD/../TutorialFiles/inputs/0.001_input.root $PWD/
 ```
 Once the script finishes processing the files, you can go ahead and delete the newly created scratch directory. Sometimes it isn't able to do this on its own, but this will hopefully be fixed in the future.
 
-3) Navigate to the output directory and open up the 0.001 GeV signal file in ROOT. Let's examine the number of reconstructed hits read out from the detector.
+3) Navigate to the output directory and open up the 0.001 GeV signal file in ROOT. Let's examine the number of reconstructed hits read out from the ECal.
 ```
 cd outputs
 root 0.001_unsorted.root
@@ -39,3 +39,11 @@ bsub -q short -W 5 -n 1 -R "select[centos7] span[hosts=1]" singularity run --hom
 bsub -q short -W 5 -n 1 -R "select[centos7] span[hosts=1]" singularity run --home $PWD $PWD/ldmx_dev_latest.sif . python3 $PWD/LDMX-scripts/pyEcalVeto/treeMaker.py --batch -i $PWD/LDMX-scripts/TutorialFiles/inputs/1.0_input.root -g 1.0 -o $PWD/LDMX-scripts/pyEcalVeto/outputs
 ```
 It's crucial that you run `bsub` from the directory where your singularity image file (.sif) is located. If your image has a different name than the one shown here, make sure to point the command to the correct file. Note the judicious application of absolute file paths. This is good practice when working from inside the container, as it can be finicky about the locations of files sometimes.
+
+3) Navigate to the output directory and open up the 1.0 GeV signal file in ROOT. Let's examine the transverse RMS deviation of ECal hits.
+```
+cd LDMX-scripts/pyEcalVeto/outputs
+root 1.0_unsorted.root
+new TBrowser()
+```
+Browse through the file and select the `showerRMS` leaf under the `EcalVeto` branch. It should be the fourth leaf down from `nReadoutHits`. If all goes as expected, you should see the following histogram.
