@@ -50,4 +50,4 @@ Browse through the file and select the `showerRMS` leaf under the `EcalVeto` bra
 ![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/showerRMS_hist.png)
 
 ## Plotting and Visualization
-1) 
+1) For the last part of this tutorial, we'll go over how to generate plots that you can present during group meetings. The template configuration file for plotting is provided under `plotting_template.conf` in the `TutorialFiles` folder. Open it up and take a look around to get a feel for all the settings that are available, and feel free to modify it as you see fit! 
