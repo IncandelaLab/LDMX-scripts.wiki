@@ -72,3 +72,15 @@ ldmx python3 plotVariables.py $PWD/../TutorialFiles/plotting_template.py
 scp -r <USER>@centos7.slac.stanford.edu:/nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto/plots <LOCAL_DESTINATION>
 <ENTER_PASSWORD>
 ```
+If all goes as expected, you should see the following images downloaded to whatever local destination you specified. They're not the prettiest plots in the world because of the low statistics!
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log-1.png)
