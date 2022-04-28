@@ -1,9 +1,9 @@
-In the past, our analysis was done either through direct changes to the software or through the kickstart repository `ldmx-analysis`. Frequent software changes made this workflow untenable, so a Python-based analysis framework emerged within our group to hopefully be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files using `pyEcalVeto`.
+In the past, our analysis was done through the kickstart repository `ldmx-analysis`. Frequent software changes made this difficult, so a Python-based analysis framework emerged within our group to be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files using `pyEcalVeto`.
 
-**NOTE**: There are plans to refactor the Python code in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
+**NOTE**: There are plans to refactor `pyEcalVeto` in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
 
 ## Processing ROOT Files Interactively
-1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to `pyEcalVeto` and examining `treeMaker.py`. This script processes each event and calculates a whole slew of kinematic variables, some of which we feed to a machine learning algorithm called a boosted decision tree (BDT). For now, we'll just use this script to analyze the files we've been given. Let's also make a directory to hold whatever gets output later.
+1) The ROOT files for this tutorial are provided under `inputs` in the `TutorialFiles` folder. Start by navigating to `pyEcalVeto` and examine `treeMaker.py`. This script processes each event and calculates a slew of kinematic variables, some of which we feed to a machine learning program called a boosted decision tree (BDT). For now, we'll use this script to analyze the tutorial files. Let's also make a directory to hold whatever gets output later.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
 ldmx python3 treeMaker.py --help
