@@ -28,5 +28,6 @@
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
 #### *Processing ROOT Files Interactively*
 #### *Submitting Batch Jobs*
+#### *Plotting and Visualization*
 
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
