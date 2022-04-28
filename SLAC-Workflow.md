@@ -61,3 +61,10 @@ mv 0.1_unsorted.root 0.1_tree.root
 mv 1.0_unsorted.root 1.0_tree.root
 ```
 The last few commands above navigate to the folder with our processed ROOT files and change their names to ones that are recognized by the plotting script.
+
+2) Now we'll navigate to the plotting scripts folder and make our plots with the `plotVariables.py` script. We have to point this script to the .conf file that specifies all of the settings for our plots.
+```
+cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/plotting
+ldmx python3 plotVariables.py $PWD/../TutorialFiles/plotting_template.py
+```
+
