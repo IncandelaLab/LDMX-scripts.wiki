@@ -73,4 +73,14 @@ scp -r <USER>@centos7.slac.stanford.edu:/nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3
 <ENTER_PASSWORD>
 ```
 If all goes as expected, you should find the following images downloaded to whatever location you specified.
-
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/nReadoutHits_base_log.pdf)
