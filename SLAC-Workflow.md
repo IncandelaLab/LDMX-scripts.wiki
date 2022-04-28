@@ -50,4 +50,14 @@ Browse through the file and select the `showerRMS` leaf under the `EcalVeto` bra
 ![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/showerRMS_hist.png)
 
 ## Plotting and Visualization
-1) For the last part of this tutorial, we'll go over how to generate plots that you can present during group meetings. The template configuration file for plotting is provided under `plotting_template.conf` in the `TutorialFiles` folder. Open it up and take a look around to get a feel for all the settings that are available, and feel free to modify it as you see fit! 
+1) For the last part of this tutorial, we'll go over how to generate plots that you can present during group meetings. The template configuration file for plotting is provided under `plotting_template.conf` in the `TutorialFiles` folder. Open it up and take a look around to get a feel for all the settings that are available, and feel free to modify it as you see fit! Let's navigate to `pyEcalVeto` and create a folder to hold the plots that we're about to generate.
+```
+cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0/LDMX-scripts/pyEcalVeto
+mkdir plots
+cd outputs
+mv 0.001_unsorted.root 0.001_tree.root
+mv 0.01_unsorted.root 0.01_tree.root
+mv 0.1_unsorted.root 0.1_tree.root
+mv 1.0_unsorted.root 1.0_tree.root
+```
+The last few commands above navigate to the folder with our processed ROOT files and change their names to ones that are recognized by the plotting script.
