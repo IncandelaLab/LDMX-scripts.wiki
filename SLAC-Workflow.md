@@ -1,4 +1,4 @@
-In the past, our analysis was done through the kickstart repository `ldmx-analysis`. Frequent software changes made this difficult, so a Python-based analysis framework emerged within our group to be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files using `pyEcalVeto`.
+In the past, our analysis was done through the kickstart repository `ldmx-analysis`. Frequent software changes made this difficult, so a Python-based analysis framework emerged within our group to be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files with `pyEcalVeto`.
 
 **NOTE**: There are plans to refactor `pyEcalVeto` in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
 
