@@ -26,7 +26,7 @@ ldmx cmake ..
 
 ## Installing LDMX-scripts and Dependencies
 1) Start by `pip` installing `numpy`, `matplotlib`, and `xgboost` to your user directory.
-2) Then just clone the `LDMX-scripts` repository.
+2) Then just navigate to your workspace and clone the `LDMX-scripts` repository.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
 git clone https://github.com/IncandelaLab/LDMX-scripts.git
