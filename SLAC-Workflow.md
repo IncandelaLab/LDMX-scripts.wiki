@@ -29,7 +29,7 @@ Browse through the file and select the `nReadoutHits` leaf under the `EcalVeto` 
 
 ## Submitting Batch Jobs
 
-1) Oftentimes you'll need to run over a large number of files. This is where batch submission comes into play. Start by setting `LSB_JOB_REPORT_MAIL=Y` to receive email updates about the job's progress. You'll need to set this variable every time you open up a new terminal if you want to receive updates.
+1) Oftentimes you'll need to run over a large number of files. This is where batch submission comes into play. Start by setting `LSB_JOB_REPORT_MAIL=Y` to receive email updates about your jobs' progress. You'll need to set this variable every time you open up a new terminal if you want to receive updates.
 2) Navigate to your workspace and submit some batch jobs. This is done through the `bsub` command. You can set which queue to submit a job to with the `-q` flag (Available options are `short`, `medium`, and `long`), specify how long a job is expected to run in minutes with the `-W` flag, and set how many cores you want to use with the `-n` flag. Let's have `treeMaker.py` run over each file as before and process all of the events this time. We'll submit the jobs to the `short` queue, running each on a single core with an expected run time of 5 minutes.
 ```
 cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
