@@ -47,3 +47,5 @@ root 0.001_unsorted.root
 new TBrowser()
 ```
 Browse through the file and select the `showerRMS` leaf under the `EcalVeto` branch. It should be the fourth leaf down from `nReadoutHits`. If all goes as expected, you should see the following histogram.
+
+![](https://github.com/IncandelaLab/LDMX-scripts/blob/master/TutorialFiles/images/showerRMS_hist.png)
