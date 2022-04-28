@@ -29,5 +29,5 @@ Browse through the file and select the `nReadoutHits` leaf under the `EcalVeto` 
 
 ## Submitting Batch Jobs
 
-1) Oftentimes you'll need to run over a large number of files. This is where batch submission comes into play. You can just submit the command as a batch job and let another machine do all the calculations while you work on something else! Start by setting `LSB_JOB_REPORT_MAIL=Y` to receive email updates about the job's progress. You'll need to reset this every time you open up a new terminal.
+1) Oftentimes you'll need to run over a large number of files. This is where batch submission comes into play. You can just submit the command as a batch job and let another machine do all the calculations while you work on something else! Start by setting `LSB_JOB_REPORT_MAIL=Y` to receive email updates about the job's progress. You'll need to set this variable every time you open up a new terminal if you want to receive updates.
 2)
