@@ -1,4 +1,4 @@
-We are not root users at Pod so it's easier for us to run scripts within containers there. ***This page assumes you've already installed ldmx-sw locally and have a Pod computing account.***
+We are not root users at Pod so it's easier for us to run scripts within containers there. You only have to push a new Docker image or make a new .sif file when there are changes to the software. Othwerwise, you can run as many things as you like with the same .sif in your Pod directory.  ***This page assumes you've already installed ldmx-sw locally and have a Pod computing account.***
 
 ## Push Your Compiled Software as an Image to Docker Hub
 1) Navigate in your terminal window to where you've installed ldmx-sw and source the `ldmx-env.sh` script.
