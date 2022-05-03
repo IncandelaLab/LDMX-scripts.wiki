@@ -17,7 +17,7 @@ You only need to do this the first time you want to use that Docker image. The `
 
 3) Run whatever scripts you like with your Singularity image!
 ```
-singularity run --no-home /home/aminali/ldmx_dev_latest.sif .
+singularity run --no-home <filepath_to_your_sif_here> .
 ```
 You will need to preface any command with the above.
 
