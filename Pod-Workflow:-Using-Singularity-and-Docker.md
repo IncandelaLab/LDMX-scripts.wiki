@@ -1,4 +1,30 @@
-We are not root users at Pod so it's easier for us to run scripts within containers there. ***This page assumes you've already made a Docker container with ldmx-sw and have a Pod computing account.***
+We are not root users at Pod so it's easier for us to run scripts within containers there. ***This page assumes you've already installed ldmx-sw locally and have a Pod computing account.***
+
+## Push Your Compiled Software as an Image to Docker Hub
+1) Navigate in your terminal window to where you've installed ldmx-sw and source the `ldmx-env.sh` script.
+2) Make a `Dockerfile` in the directory containing ldmx-sw. The contents of the file should match below. Check that the `ARG DEV_TAG` is set to the tag you used to install ldmx-sw.
+```
+ARG DEV_TAG=latest
+FROM ldmx/dev:${DEV_TAG}
+
+# install ldmx-sw into the container at /usr/local
+COPY . /code
+RUN rm -rf /code/ldmx-sw/build &&\
+    mkdir /code/ldmx-sw/build &&\
+    ./home/ldmx.sh /code/ldmx-sw/build cmake -DCMAKE_INSTALL_PREFIX=/usr/local .. &&\
+    ./home/ldmx.sh /code/ldmx-sw/build make install &&\
+    rm -rf code
+
+COPY ./ldmx-sw/scripts/docker_entrypoint.sh /home/docker_entrypoint.sh
+RUN chmod 755 /home/docker_entrypoint.sh
+ENTRYPOINT ["/home/docker_entrypoint.sh"]
+```
+3) Build and then push the Docker image to Docker Hub.
+```
+docker build . -t <docker_user_name>/<docker_repo_name>:<tag_name>
+docker push <docker_user_name>/<docker_repo_name>:<tag_name>
+```
+
 ## Make a Singularity Image File
 1) SSH onto Pod and load Singularity
 ```
