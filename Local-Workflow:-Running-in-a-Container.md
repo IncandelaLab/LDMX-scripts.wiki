@@ -1,4 +1,34 @@
-In using the Pod workflow, many of your edits and changes begin locally and it's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run a script on your own computer, as we have less control over the dependencies installed at SLAC and Pod. 
+In using the Pod workflow, many of your edits and changes begin locally and it's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run a script on your own computer, as we have less control over the dependencies installed at SLAC and Pod. Included here are instructions for installing ldmx-analysis. *You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
+
+## Install Software Locally Using Docker
+1) Install Docker if you do not have it already -- https://docs.docker.com/get-docker/  -- and make a Docker account.
+2) Install the version of ldmx-sw that you need (change the GitHub branch/tag).
+```
+git clone -b <insert branch name here> --recursive https://github.com/LDMX-Software/ldmx-sw.git
+source ldmx-sw/scripts/ldmx-env.sh
+ldmx pull [dev/pro/local] <insert tag name here>      #optional, changes container used to install ldmx-sw
+cd ldmx-sw; mkdir build; cd build;
+ldmx cmake ..
+ldmx make install
+```
+If you are trying to change the container used to install ldmx-sw and you get an error with the `ldmx pull` line, look into the `ldmx-env.sh` file. It's possible the syntax has just changed a bit.
+
+*OPTIONAL/OBSOLETE: Install the version of ldmx-analysis that works with the version of ldmx-sw you have*
+```
+git clone https://github.com/LDMX-Software/ldmx-analysis.git
+git reset --hard <insert_commit_hash_number_here> ***optional***
+git checkout <insert branch name here> ***optional***
+cd ldmx-analysis; git submodule update —init —recursive [added the submodule update to handle “could not find load file: BuildMacros”]
+mkdir build; cd build
+ldmx cmake ..
+ldmx make install
+```
+3) Make any changes you need to ldmx-sw. Changes should be tested by rebuilding ldmx-sw.
+```
+#in the ldmx-sw/build/ directory
+ldmx cmake ..
+ldmx make install
+```
 
 ## Setup a New Terminal Window
 Most of the workflow is the same as Pod or SLAC but there are a few key things to remember.
