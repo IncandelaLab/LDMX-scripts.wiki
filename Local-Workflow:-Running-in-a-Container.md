@@ -1,4 +1,5 @@
-In using the Pod workflow, many of your edits and changes begin locally and it's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run a script on your own computer, as we have less control over the dependencies installed at SLAC and Pod. Included here are instructions for installing ldmx-analysis. *You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
+In using the Pod workflow, many of your edits and changes begin locally and it's a good idea to test that everything is running before you push a Docker image. There also may be occasions where it is easier to run a script on your own computer, as we have less control over the dependencies installed at SLAC and Pod. **The environment script requires that you're using a bash shell.**  
+*Included here are instructions for installing ldmx-analysis. You almost certainly do not need to do this section as the group has made our own python-based analysis scripts.*
 
 ## Install Software Locally Using Docker
 1) Install Docker if you do not have it already -- https://docs.docker.com/get-docker/  -- and make a Docker account.
