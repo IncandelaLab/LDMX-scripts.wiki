@@ -65,3 +65,8 @@ ldmx python3 gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> 
 ```
 ldmx python3 gabrielle_bdtEval.py -i <filepath_to_100k_pn_flatout.root_here> -o <filepath_to_output_directory> -g 100k_pn_evalout
 ```
+6) Look at the output trees (`100k_pn_testprod.root` and `100k_pn_evalout.root`) using a ROOT TBrowser.
+```
+ldmx root
+new TBrowser
+```
