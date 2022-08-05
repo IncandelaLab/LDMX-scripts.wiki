@@ -13,6 +13,7 @@ The GitHub links below contain most of the software that you will be using for y
 * https://ldmx-software.github.io/docs
 
 ## Miscellaneous Links
+* [LDMX Basics Seminar by Tom](https://indico.fnal.gov/event/49207/)
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment  
 * [ldmx_seminar_ucsb_vdutta.pdf](https://github.com/IncandelaLab/LDMX-scripts/files/8622408/ldmx_seminar_ucsb_vdutta.pdf)
 
