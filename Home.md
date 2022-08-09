@@ -16,5 +16,5 @@ The GitHub links below contain most of the software that you will be using for y
 * [LDMX Basics Seminar by Tom](https://indico.fnal.gov/event/49207/)
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment  
 * [UCSB HEX Seminar Slides by Valentina](https://github.com/IncandelaLab/LDMX-scripts/files/8622408/ldmx_seminar_ucsb_vdutta.pdf)
-*[MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)
+* [MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)
 
