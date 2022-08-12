@@ -61,7 +61,7 @@ ldmx fire v3_v13_tskim_pn_config.py
 ```
 ldmx python3 gabrielle_treeMaker.py -i <filepath_to_100k_pn_testprod.root_here> -o <filepath_to_output_directory> -g 100k_pn_flatout
 ```
-5) Apply the v3 Gabrielle BDT on the output file using `gabrielle_bdtEval.py` and the pkl file. Note that the script uses `ROOTmanager.py` and `gabrielle_treeMaker.py` so you need both in your working directory as well. This should finish near instantly and outputs `100k_pn_evalout.root` when done.
+5) Apply the v3 Gabrielle BDT on the output file using `gabrielle_bdtEval.py` and the BDT file `gabrielle_train_out_v3_weights.pkl`. Note that the script uses `ROOTmanager.py` and `gabrielle_treeMaker.py` so you need both in your working directory as well. This should finish near instantly and outputs `100k_pn_evalout.root` when done.
 ```
 ldmx python3 gabrielle_bdtEval.py -i <filepath_to_100k_pn_flatout.root_here> -o <filepath_to_output_directory> -g 100k_pn_evalout
 ```
