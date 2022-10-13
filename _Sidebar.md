@@ -1,4 +1,4 @@
-## [Getting Started](https://github.com/IncandelaLab/LDMX-scripts/wiki)
+## [LDMX](https://github.com/IncandelaLab/LDMX-scripts/wiki)
 https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure
 #### *Publications*
 #### *GitHub Links*
