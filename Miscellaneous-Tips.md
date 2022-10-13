@@ -1,4 +1,4 @@
-### [Help with LDMX Files](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)
+### [Help with LDMX Variables](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)
 
 Miscellaneous tips for SLAC:
 * Don't forget to include the `-XY` flag when logging in to SLAC! Without this, you won't be able to view the contents of ROOT files interactively through a `TBrowser`
