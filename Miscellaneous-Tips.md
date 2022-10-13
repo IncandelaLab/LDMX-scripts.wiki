@@ -1,3 +1,5 @@
+### [Help with LDMX Files](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)
+
 Miscellaneous tips for SLAC:
 * Don't forget to include the `-XY` flag when logging in to SLAC! Without this, you won't be able to view the contents of ROOT files interactively through a `TBrowser`
 * Use the `-j` flag when doing `ldmx make install` to expedite the process. A recommended setting is `-j2`, but you could go higher. Do keep the setting below `-j10`
