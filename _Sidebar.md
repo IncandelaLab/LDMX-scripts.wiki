@@ -1,4 +1,4 @@
-## [LDMX @ UCSB](https://github.com/IncandelaLab/LDMX-scripts/wiki)
+## [LDMX @ UCSB](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-@-UCSB)
 #### *Publications*
 #### *GitHub Links*
 #### *Miscellaneous Links*
