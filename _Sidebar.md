@@ -1,5 +1,4 @@
-## [LDMX](https://github.com/IncandelaLab/LDMX-scripts/wiki)
-https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure
+## [LDMX @ UCSB](https://github.com/IncandelaLab/LDMX-scripts/wiki)
 #### *Publications*
 #### *GitHub Links*
 #### *Miscellaneous Links*
