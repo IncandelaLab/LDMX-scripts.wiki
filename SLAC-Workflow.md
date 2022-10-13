@@ -1,3 +1,38 @@
+This is a tutorial that will walk you through setting up your workspace at SLAC.
+
+## Installing ldmx-sw
+1) Start by logging in to a CentOS machine at SLAC and navigating to your user directory. You'll need to enable the developer's toolset every time you log in.
+```
+ssh -XY <USER>@centos7.slac.stanford.edu
+<ENTER PASSWORD>
+scl enable devtoolset-8 bash
+cd /nfs/slac/g/ldmx/users/<USER>
+```
+2) Make a directory to host your workspace and clone the `LDMX-Software` repository. For this tutorial, we'll be installing `v3.0.0` which is the most stable version of the software for which we have plenty of samples. In principle though, you can install any version of the software with the `-b` flag. Also, don't forget the `--recursive` flag when cloning the repository!
+```
+mkdir ldmx-sw-v3.0.0
+cd ldmx-sw-v3.0.0
+git clone --recursive https://github.com/LDMX-Software/ldmx-sw.git -b v3.0.0
+```
+3) Set up the environment with `source ldmx-sw/scripts/ldmx-env.sh`. You'll need to source this script every time you open up a new terminal.
+4) Make a build directory and configure the build.
+```
+cd ldmx-sw
+mkdir build
+cd build
+ldmx cmake ..
+```
+5) Build and install ldmx-sw with `ldmx make install`. Don't be surprised if you see a few warnings. As long as no fatal errors occur, everything should install correctly.
+
+## Installing LDMX-scripts and Dependencies
+1) Start by `pip` installing `numpy`, `matplotlib`, and `xgboost` to your user directory.
+2) Then just navigate to your workspace and clone the `LDMX-scripts` repository.
+```
+cd /nfs/slac/g/ldmx/users/<USER>/ldmx-sw-v3.0.0
+git clone https://github.com/IncandelaLab/LDMX-scripts.git
+```
+
+
 In the past, our analysis was done through the kickstart repository `ldmx-analysis`. Frequent software changes made this difficult, so a Python-based analysis framework emerged within our group to be more immune to chaotic development periods. This part of the tutorial will walk you through analyzing a collection of ROOT files with `pyEcalVeto`.
 
 **NOTE**: There are plans to refactor `pyEcalVeto` in the interest of being more user-friendly and enhancing readability. This page will be updated once this is done.
