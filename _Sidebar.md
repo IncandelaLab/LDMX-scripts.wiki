@@ -19,11 +19,8 @@
 #### *Make a Singularity Image File*
 ### Tutorial for Pod Workflow
 
-## [Installing LDMX Software at SLAC](https://github.com/IncandelaLab/LDMX-scripts/wiki/Installing-LDMX-Software-at-SLAC)
-### Installing ldmx-sw
-#### *Installing LDMX-scripts and Dependencies*
-
 ## [SLAC Workflow](https://github.com/IncandelaLab/LDMX-scripts/wiki/SLAC-Workflow)
+#### *Installing ldmx-sw, LDMX-scripts, and dependencies*
 #### *Processing ROOT Files Interactively*
 #### *Submitting Batch Jobs*
 #### *Plotting and Visualization*
