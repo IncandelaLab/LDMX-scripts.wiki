@@ -17,5 +17,7 @@ The GitHub links below contain most of the software that you will be using for y
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment  
 * [UCSB HEX Seminar Slides by Valentina](https://github.com/IncandelaLab/LDMX-scripts/files/8622408/ldmx_seminar_ucsb_vdutta.pdf)
 * [MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)
-* https://arxiv.org/abs/1902.08570 (ParticleNet Paper)
+* https://arxiv.org/abs/1902.08570 (ParticleNet Paper).  
+* [seg-mip BDT presentation](https://github.com/IncandelaLab/LDMX-scripts/files/10702791/seg-mip.BDT.presentation.pdf)
+
 
