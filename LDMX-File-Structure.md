@@ -20,7 +20,9 @@ The different collections are stored as separate branches, roughly corresponding
 
 ### **Level 3: Leaves**  
 Within the collections are the actual variables. These can be ints, vectors, or custom objects (`SimParticle`, `SimCalorimeterHit`, etc) defined in `ldmx-sw`. Some of the collections and their variables are defined below.   
-*Useful notes*: The default energy scale for most variables is currently MeV. If the variable only has values of 0 or 1, it's a "flag" or "tag" type variable. O means "no" or "false" and 1 means "yes" or "true" for variables like `isNoise` and `passesVeto`.
+
+*Note*: The default energy scale for most variables is currently MeV. If the variable only has values of 0 or 1, it's a "flag" or "tag" type variable. 0 means "no" or "false" and 1 means "yes" or "true" for variables like `isNoise` and `passesVeto`.   
+
 * `EcalVeto`:  A collection of EcalVetoResult objects (defined in `ldmx-sw/Ecal/[src/include]/Ecal/Event`) with variables filled by the EcalVetoProcessor (found in `ldmx-sw/Ecal/[src/include]/Ecal/`). 
 * `SimParticles`: A map connecting SimParticle objects (defined in `ldmx-sw/SimCore/[src/include]/SimCore/Event`) to an integer track ID. When reading in the leaves, `SimParticles.first` represents the track ID and `simParticles.second` represents the SimParticle object.  
 * `_____SimHits`: A collection of SimCalorimeterHit objects (defined in `ldmx-sw/SimCore/[src/include]/SimCore/Event`) that represent a simulated hit in the subdetector. These are "truth" level variables and contain information we would not have when actually running, such as the PDG ID for the particles that contribute to the hit.
