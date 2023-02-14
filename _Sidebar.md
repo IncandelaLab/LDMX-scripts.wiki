@@ -24,4 +24,6 @@
 #### *Submitting Batch Jobs*
 #### *Plotting and Visualization*
 
-## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)
+## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)   
+
+## [LDMX File Structure](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)
