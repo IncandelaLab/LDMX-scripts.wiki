@@ -1,6 +1,7 @@
 We are not root users at Pod so it's easier for us to run scripts within containers there. You only have to push a new Docker image or make a new .sif file when there are changes to the software. Othwerwise, you can run as many things as you like with the same .sif in your Pod directory.  ***This page assumes you've already installed ldmx-sw locally and have a Pod computing account.***
 
 ## Push Your Compiled Software as an Image to Docker Hub
+NOTE: You should only do this if you've changed your installation of `ldmx-sw` in some way. If you do not need a customized installation of `ldmx-sw`, use one of the provided Docker images found [here](https://hub.docker.com/u/ldmx) to create a Singularity image file.
 1) Navigate in your terminal window to where you've installed ldmx-sw and source the `ldmx-env.sh` script.
 2) Make a `Dockerfile` in the directory containing ldmx-sw. The contents of the file should match below. Check that the `ARG DEV_TAG` is set to the tag you used to install ldmx-sw.
 ```
