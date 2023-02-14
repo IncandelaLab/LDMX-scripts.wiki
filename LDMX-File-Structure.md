@@ -1,4 +1,4 @@
-All analyses will involve manipulating the information we have stored for simulated events and the ROOT files containing this information can be difficult to navigate. This is an overview of how the (current) files are structured to help. Opening a ROOT file in a TBrowser can also be very helpful to visually see the structure.
+All analyses will involve manipulating the information we have stored for simulated events and the ROOT files containing this information can be difficult to navigate. This is an overview of how the (current) files are structured to help get people started. Opening a ROOT file in a TBrowser can also be very helpful to visually see the structure.
 
 ### **Level 0: File**  
 The name of the file should give information about the conditions simulated.  
