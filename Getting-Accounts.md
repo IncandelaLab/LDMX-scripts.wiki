@@ -1,7 +1,7 @@
 Much of our work is done on computing clusters, either here at UCSB or over at SLAC, and we use Indico agendas for meetings to discuss progress. This means you'll need a lightweight CERN account and possibly a Pod/SLAC computing account.
 
 ## Lightweight CERN Account
-Access the account registration form [here](https://account.cern.ch/account/Externals). It should only take a few minutes to set up a lightweight CERN account. Once you have an account, make sure to message the current meeting organizer (with account email) and have them add you to the Indico agenda.
+Access the account registration form [here](https://account.cern.ch/account/Externals). It should only take a few minutes to set up a lightweight CERN account. Once you have an account, log in to [Indico](https://indico.cern.ch/category/8689/) to confirm the account is setup. Then message the current meeting organizer (with your account's email) and have them add you to the Indico agenda.
 
 ## Pod Computing Account
 Access the account registration form [here](https://csc.cnsi.ucsb.edu/forms/user-account). You can expect to have an account set up within a couple of days following the completion of the form. You can put "LDMX development and analysis" or something similar for the project description. This project is not currently receiving funding from the NSF. ~~You only need a Pod account and select "Highly Parallel" from the menu where the form asks for a job type.~~ (form updated, no longer applicable)
