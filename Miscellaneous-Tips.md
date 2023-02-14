@@ -1,10 +1,11 @@
 ### [Help with LDMX Variables](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)   
 
 Miscellaneous tips for Linux terminal:
-* Most frequently used longer commands can be aliased to a shorter, easier-to-remember name by using `~/.bash_profile` or `~/.bashrc`. Add a line with `alias newcommand='<insert full command here>'` to either. (You can also use aliasing to cover misspellings of common commands 👀)   
+* Most frequently used longer commands can be aliased to a shorter, easier-to-remember name by using `~/.bash_profile` or `~/.bashrc`. Add a line with `alias newcommand='<insert full command here>'` to either. (You can also use aliasing to cover misspellings of common commands 👀). There is an example `.bashrc` file copied from Pod with some aliases in the TutorialFiles folder.    
 * `nohup <insert full command here> > filename.out &` is amazingly useful for interactive commands that take a while to run. (Notably, the `hadd` command to combine root files for training and testing subsets can take a while.) `nohup` stands for "no hangup" so your command will continue to run even if your ssh session times out. The output that would be typically printed to your terminal is saved in `filename.out` and the ampersand (`&`) works as it usually does, running the command in the background so you can continue to use the terminal.   
 * Use `scp username@server.hostname:/path/to/remote/file .` or `scp /path/to/local/file username@server.hostname:/path/to/destination` to move files from your local storage to a remote server. It works similarly to the `cp` command so you can use a period to stand for your current directory.   
 * `ls -F | grep -v / | wc -l` will show the number of files in a directory (not counting subdirectories).  
+* `hadd final.root file1.root file2.root` will merge file1 and file2 into a new rootfile. This command also works with wildcards so you can use `hadd final.root filename_run*.root` to merge all rootfiles that start with "filename_run" into one. **Not** a Linux tip but a ROOT one -- a working install of ROOT is needed.
   
 Miscellaneous tips for Docker:   
 * To use an environmental variable inside the container, add `-e YOURVARIABLE=value` to the `docker run` command. For the LDMX framework, the `docker run` command is bundled into the alias `ldmx`. Search the `ldmx-env.sh` file for `docker run` and you can add your variable there. Make sure to source `ldmx-env.sh` after your changes.  
