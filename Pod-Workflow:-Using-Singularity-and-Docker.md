@@ -34,12 +34,12 @@ module load singularity
 ```
 You will need to load Singularity every time you connect to Pod. You also need to be connected to UCSB's campus network to SSH to Pod so VPN in if you're off-campus.  
 
-2) Make a Singularity image file from your Docker image.
+2) Make a Singularity image file from your (or the collaboration's) Docker image.
 ```
 export LDMX_PRODUCTION_IMG=$(pwd -P)/<some_descriptive_name>.sif
 singularity build ${LDMX_PRODUCTION_IMG} docker://<docker-user-name>/<docker-repo-name>:<tag-name>
 ```
-You only need to do this the first time you want to use that Docker image. The `.sif` file will be saved so you can point to it and use it again by setting `LDMX_PRODUCTION_IMG` to its location. You can also skip using the `LDMX_PRODUCION_IMG` variable but the group's batch submission scripts use it.
+The `ldmx/dev:<tag-name>` and `ldmx/pro:<tag-name>` Docker images are produced by the collaboration's software developers. If you do not need a customized installation of `ldmx-sw`, use one of the provided images found [here](https://hub.docker.com/u/ldmx). You only need to do this the first time you want to use that Docker image. The `.sif` file will be saved so you can point to it and use it again by setting `LDMX_PRODUCTION_IMG` to its location. You can also skip using the `LDMX_PRODUCION_IMG` variable but the group's batch submission scripts use it.
 
 3) Run whatever scripts you like with your Singularity image!
 ```
