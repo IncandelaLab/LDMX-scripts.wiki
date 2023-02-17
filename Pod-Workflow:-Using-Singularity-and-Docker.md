@@ -44,7 +44,7 @@ The `ldmx/dev:<tag-name>` and `ldmx/pro:<tag-name>` Docker images are produced b
 
 3) Run whatever scripts you like with your Singularity image!
 ```
-singularity run --no-home <filepath_to_your_sif_here> .
+singularity run --no-home <filepath_to_your_sif_here> . [note that there is a period at the end of this! need it
 ```
 You will need to preface any command with the above.
 
