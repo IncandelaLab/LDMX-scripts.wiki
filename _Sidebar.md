@@ -27,3 +27,7 @@
 ## [Miscellaneous Tips](https://github.com/IncandelaLab/LDMX-scripts/wiki/Miscellaneous-Tips)   
 
 ## [LDMX File Structure](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)
+
+## [Software Used By LDMX](https://github.com/IncandelaLab/LDMX-scripts/wiki/Software-Used-by-LDMX)
+
+## [Moving Lots of Data with Globus](https://github.com/IncandelaLab/LDMX-scripts/wiki/Moving-Lots-of-Data-with-Globus)
