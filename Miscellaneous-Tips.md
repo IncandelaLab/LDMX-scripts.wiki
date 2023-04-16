@@ -1,3 +1,4 @@
+### [Help with LDMX Software Tools](https://github.com/IncandelaLab/LDMX-scripts/wiki/Software-used-by-LDMX)
 ### [Help with LDMX Variables](https://github.com/IncandelaLab/LDMX-scripts/wiki/LDMX-File-Structure)   
 
 Miscellaneous tips for Linux terminal:
