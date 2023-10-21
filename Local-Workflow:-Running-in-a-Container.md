@@ -14,6 +14,8 @@ ldmx make install
 ```
 If you are trying to change the container used to install ldmx-sw and you get an error with the `ldmx pull` line, look into the `ldmx-env.sh` file. It's possible the syntax has just changed a bit.
 
+**Official tutorial from LDMX document**: https://ldmx-software.github.io/Building-ldmx-sw.html
+
 *OPTIONAL/OBSOLETE: Install the version of ldmx-analysis that works with the version of ldmx-sw you have*
 ```
 git clone https://github.com/LDMX-Software/ldmx-analysis.git
