@@ -79,10 +79,10 @@ singularity build ${LDMX_PRODUCTION_IMG} docker://ldmx/pro:latest
 ```
 scp filename  remoteuser@remotehost:/remote/directory
 ```
-You will need to fill in the arguments of scp as follows:
+You will need to fill in the arguments of scp as follows: 
 
-filename = /local/path/to/ldmx_production_latest.sif
-remoteuser = your username on POD
+filename = /local/path/to/ldmx_production_latest.sif \
+remoteuser = your username on POD \
 remotehost = IP address of SSH server
 
 To find remotehost, run the following commands in a new terminal window (the output will be the IP address for your scp command)
@@ -98,7 +98,7 @@ echo 'export LDMX_PRODUCTION_IMG=~/ldmx_production_latest.sif' >> ~/.bashrc
 echo "alias ldmx-pro='singularity run --no-home ${LDMX_PRODUCTION_IMG} .'" >>  ~/.bashrc
 source ~/.bashrc
 ```
-We have added the ldmx-pro alias to our bashrc file so it will be defined on startup of a terminal window (we then it here so we don't have to restart our terminal)
+We have added the ldmx-pro alias to our bashrc file so it will be defined on startup of a bash session (we then source it here so we don't have to restart our terminal)
 
 6) Run whatever scripts you like with your singularity image file!
 ```
