@@ -77,7 +77,7 @@ singularity build ${LDMX_PRODUCTION_IMG} docker://ldmx/pro:latest
 
 4) Copy .sif file to POD with scp (run this command locally, not on POD)
 ```
-scp filename  remoteuser@remotehost:/remote/directory
+scp filename  remoteuser@remotehost:/home/remoteuser
 ```
 You will need to fill in the arguments of scp as follows: 
 
