@@ -26,7 +26,86 @@ docker build . -t <docker_user_name>/<docker_repo_name>:<tag_name>
 docker push <docker_user_name>/<docker_repo_name>:<tag_name>
 ```
 
-## Make a Singularity Image File
+## Make a Singularity Image File Locally (transfer to POD)
+1) Start a Bash session on your local computer (open Terminal on Mac or Ubuntu on Windows with WSL 2 installed)
+
+2) Build singularity container from source code
+```
+sudo apt-get update && sudo apt-get install -y \
+    build-essential \
+    libssl-dev \
+    uuid-dev \
+    libgpgme11-dev \
+    squashfs-tools \
+    libseccomp-dev \
+    pkg-config
+
+export VERSION=1.13.15 OS=linux ARCH=amd64
+
+wget -O /tmp/go${VERSION}.${OS}-${ARCH}.tar.gz https://dl.google.com/go/go${VERSION}.${OS}-${ARCH}.tar.gz && \
+sudo tar -C /usr/local -xzf /tmp/go${VERSION}.${OS}-${ARCH}.tar.gz
+
+echo 'export GOPATH=${HOME}/go' >> ~/.bashrc && \
+echo 'export PATH=/usr/local/go/bin:${PATH}:${GOPATH}/bin' >> ~/.bashrc && \
+source ~/.bashrc
+
+curl -sfL https://install.goreleaser.com/github.com/golangci/golangci-lint.sh |
+sh -s -- -b $(go env GOPATH)/bin v1.21.0
+
+mkdir -p ${GOPATH}/src/github.com/sylabs && \
+cd ${GOPATH}/src/github.com/sylabs && \
+git clone https://github.com/sylabs/singularity.git && \
+cd singularity
+
+git checkout v3.6.3
+
+cd ${GOPATH}/src/github.com/sylabs/singularity && \
+./mconfig && \
+cd ./builddir && \
+make && \
+sudo make install
+
+singularity version
+```
+
+3) Convert the LDMX-production (precompiled ldmx-sw) Docker image to a singularity (.sif) image file (this will go into your current directory)
+```
+export LDMX_PRODUCTION_IMG=$(pwd -P)/ldmx_production_latest.sif
+
+singularity build ${LDMX_PRODUCTION_IMG} docker://ldmx/pro:latest
+```
+
+4) Copy .sif file to POD with scp (run this command locally, not on POD)
+```
+scp filename  remoteuser@remotehost:/remote/directory
+```
+You will need to fill in the arguments of scp as follows:
+
+filename = /local/path/to/ldmx_production_latest.sif
+remoteuser = your username on POD
+remotehost = IP address of SSH server
+
+To find remotehost, run the following commands in a new terminal window (the output will be the IP address for your scp command)
+```
+ssh username@pod-login1.cnsi.ucsb.edu 
+
+echo $SSH_CONNECTION | awk '{print $3}'
+```
+
+5) Now create your ldmx-pro alias for running scripts
+```
+echo 'export LDMX_PRODUCTION_IMG=~/ldmx_production_latest.sif' >> ~/.bashrc
+echo "alias ldmx-pro='singularity run --no-home ${LDMX_PRODUCTION_IMG} .'" >>  ~/.bashrc
+source ~/.bashrc
+```
+We have added the ldmx-pro alias to our bashrc file so it will be defined on startup of a terminal window (we then it here so we don't have to restart our terminal)
+
+6) Run whatever scripts you like with your singularity image file!
+```
+ldmx-pro python3 myscript.py
+```
+
+## Make a Singularity Image File on POD (depreciated)
 1) SSH onto Pod and load Singularity
 ```
 ssh <Pod_username>@pod-login1.cnsi.ucsb.edu
