@@ -81,8 +81,10 @@ scp filename  remoteuser@remotehost:/remote/directory
 ```
 You will need to fill in the arguments of scp as follows: 
 
-filename = /local/path/to/ldmx_production_latest.sif \
-remoteuser = your username on POD \
+filename = /local/path/to/ldmx_production_latest.sif 
+
+remoteuser = your username on POD 
+
 remotehost = IP address of SSH server
 
 To find remotehost, run the following commands in a new terminal window (the output will be the IP address for your scp command)
