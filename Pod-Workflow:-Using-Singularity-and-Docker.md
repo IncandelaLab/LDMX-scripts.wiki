@@ -96,6 +96,7 @@ echo $SSH_CONNECTION | awk '{print $3}'
 
 5) Now create your ldmx-pro alias for running scripts
 ```
+export LDMX_PRODUCTION_IMG=~/ldmx_production_latest.sif
 echo 'export LDMX_PRODUCTION_IMG=~/ldmx_production_latest.sif' >> ~/.bashrc
 echo "alias ldmx-pro='singularity run --no-home ${LDMX_PRODUCTION_IMG} .'" >>  ~/.bashrc
 source ~/.bashrc
