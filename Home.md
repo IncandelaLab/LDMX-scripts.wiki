@@ -2,22 +2,28 @@ Analysis with LDMX can have many moving parts, and you'll likely develop your ow
 
 ## Publications
 Read through the papers below to get a better idea of the experiment itself. The first paper is very comprehensive, so you shouldn't expect to understand everything right away. A good rule of thumb is to focus on sections I-IV, as well as sections V.E-V.H.
-* https://arxiv.org/abs/1808.05219
-* https://arxiv.org/abs/1912.05535
+* [LDMX Design Study (2018)](https://arxiv.org/abs/1808.05219)
+* [Photon Veto Paper (2019)](https://arxiv.org/abs/1912.05535)
+* [LDMX Phenomenology Paper (2020)](https://arxiv.org/pdf/1807.01730.pdf)
+* [LDMX 8 GeV Paper (2023)](https://arxiv.org/abs/2308.15173)
 
 ## GitHub Links
 The GitHub links below contain most of the software that you will be using for your studies, as well as basic documentation.
 * https://github.com/IncandelaLab/LDMX-scripts
 * https://github.com/LDMX-Software/ldmx-sw
-* https://ldmx-software.github.io/docs
+* [ldmx-sw docs](https://ldmx-software.github.io/)
+* [ParticleNet Code (for v13 detector)](https://github.com/p-masterson/LDMX-scripts/tree/lazy-loading/GraphNet)
 
 ## Miscellaneous Links
 * [LDMX Basics Seminar by Tom](https://indico.fnal.gov/event/49207/)
 * https://confluence.slac.stanford.edu/display/MME/Light+Dark+Matter+Experiment  
 * [UCSB HEX Seminar Slides by Valentina](https://github.com/IncandelaLab/LDMX-scripts/files/8622408/ldmx_seminar_ucsb_vdutta.pdf)
-* [MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)
-* https://arxiv.org/abs/1902.08570 (ParticleNet Paper).  
+* [MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)  
 * [seg-mip BDT presentation](https://github.com/IncandelaLab/LDMX-scripts/files/10702791/seg-mip.BDT.presentation.pdf)
 * [Linux Command Line Textbook](https://openlab.citytech.cuny.edu/emt2390l/files/2020/03/The-Linux-Command-Line-Book-5th-Edition.pdf)
 
+## ParticleNet / Deep Learning
+* [ParticleNet Paper(2019)](https://arxiv.org/abs/1902.08570) 
+* [Dynamic Graph CNN Paper (2018)](https://arxiv.org/abs/1801.07829)
+* [CS231n Lecture Notes (convolutional neural networks)](https://cs231n.github.io/)
 
