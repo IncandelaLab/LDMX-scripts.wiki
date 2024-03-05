@@ -21,6 +21,7 @@ The GitHub links below contain most of the software that you will be using for y
 * [MIP Tracking Note by Phil and Juan](https://github.com/IncandelaLab/LDMX-scripts/files/9293517/LDMX_Mip_Tracking_note.pdf)  
 * [seg-mip BDT presentation](https://github.com/IncandelaLab/LDMX-scripts/files/10702791/seg-mip.BDT.presentation.pdf)
 * [Linux Command Line Textbook](https://openlab.citytech.cuny.edu/emt2390l/files/2020/03/The-Linux-Command-Line-Book-5th-Edition.pdf)
+* [Slurm Documentation](https://slurm.schedmd.com/cpu_management.html) (for submitting jobs on POD)
 
 ## ParticleNet / Deep Learning
 * [ParticleNet Paper(2019)](https://arxiv.org/abs/1902.08570) 
