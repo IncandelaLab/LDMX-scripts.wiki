@@ -22,6 +22,7 @@ The GitHub links below contain most of the software that you will be using for y
 * [seg-mip BDT presentation](https://github.com/IncandelaLab/LDMX-scripts/files/10702791/seg-mip.BDT.presentation.pdf)
 * [Linux Command Line Textbook](https://openlab.citytech.cuny.edu/emt2390l/files/2020/03/The-Linux-Command-Line-Book-5th-Edition.pdf)
 * [Slurm Documentation](https://slurm.schedmd.com/cpu_management.html) (for submitting jobs on POD, also can run ```man sbatch``` on POD terminal)
+* [More Useful Slurm Commands] (https://docs.rc.fas.harvard.edu/kb/convenient-slurm-commands/)
 
 ## ParticleNet / Deep Learning
 * [ParticleNet Paper(2019)](https://arxiv.org/abs/1902.08570) 
