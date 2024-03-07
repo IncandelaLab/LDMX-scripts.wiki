@@ -1,7 +1,9 @@
 ## [LDMX @ UCSB](https://github.com/IncandelaLab/LDMX-scripts/wiki)
+#### [*Getting Started with LDMX Software*](https://github.com/IncandelaLab/LDMX-scripts/wiki#getting-started-with-ldmx-software)
 #### [*Publications*](https://github.com/IncandelaLab/LDMX-scripts/wiki#publications)
 #### [*GitHub Links*](https://github.com/IncandelaLab/LDMX-scripts/wiki#github-links)
 #### [*Miscellaneous Links*](https://github.com/IncandelaLab/LDMX-scripts/wiki#miscellaneous-links)
+#### [*ParticleNet / Deep Learning*](https://github.com/IncandelaLab/LDMX-scripts/wiki#particlenet-/-deep-learning)
 
 ## [Getting Accounts](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts)
 #### [*Lightweight CERN Account*](https://github.com/IncandelaLab/LDMX-scripts/wiki/Getting-Accounts#lightweight-cern-account)
