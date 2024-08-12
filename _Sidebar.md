@@ -1,6 +1,6 @@
 ## [LDMX @ UCSB](https://github.com/IncandelaLab/LDMX-scripts/wiki)
 #### [*Getting Started with LDMX Software*](https://github.com/IncandelaLab/LDMX-scripts/wiki#getting-started-with-ldmx-software)
-#### [*Quick LDMX Reference](https://github.com/IncandelaLab/LDMX-scripts/wiki#quick-ldmx-reference)
+#### [*Quick LDMX Reference*](https://github.com/IncandelaLab/LDMX-scripts/wiki#quick-ldmx-reference)
 #### [*Publications*](https://github.com/IncandelaLab/LDMX-scripts/wiki#publications)
 #### [*GitHub Links*](https://github.com/IncandelaLab/LDMX-scripts/wiki#github-links)
 #### [*Miscellaneous Links*](https://github.com/IncandelaLab/LDMX-scripts/wiki#miscellaneous-links)
