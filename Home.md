@@ -3,6 +3,9 @@ Analysis with LDMX can have many moving parts, and you'll likely develop your ow
 ## Getting Started with LDMX Software:
 Follow the introductory guide given in the README for [IncandelaLab/LDMX-scripts/TutorialFiles](https://github.com/IncandelaLab/LDMX-scripts/tree/master/TutorialFiles) to begin using LDMX software and conducting basis analysis. For more guides and information, refer to the links below as well as the sidebar located on the right hand side of this page. 
 
+## Quick LDMX Reference 
+Find a brief overview of some of the LDMX variables, abbreviations, detector concept, and signal/background processes [HERE](https://github.com/DuncanWilmot/LDMX-scripts/blob/master/TutorialFiles/LDMX_reference.pdf).
+
 ## Publications
 Read through the papers below to get a better idea of the experiment itself. The first paper is very comprehensive, so you shouldn't expect to understand everything right away. A good rule of thumb is to focus on sections I-IV, as well as sections V.E-V.H.
 * [LDMX Design Study (2018)](https://arxiv.org/abs/1808.05219)
